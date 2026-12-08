@@ -162,7 +162,11 @@ Please do not pose Dashboard oriented questions in groups.io, they will not unde
 ### Addendum
 
 Remember pay special attention to your hardware's configuration, particularly the operation of the Squelch (SQL/COS) and the PTT. Under normal circumstances these will both be Active High and Active Low respectively. But in the eventuality of a difference, the receive can be changed to Active Low by going back to the relevant page in the software menu.
-
+In case of emergency and probable necessary examination with ssh - the user name is pi and the password is nanopi. It is recommended that you change the password once the repeater is operational on a network using 
+''' bash
+sudo passwd pi 
+'''
+and follow the prompt. 
 **At the end of the build you shall have one of these. It will always be http://svxlink.local:5000/status or http://xxx.xxx.xxx.xxx:5000/status. Watch the headings at the top of the page as you progress.
 
 This project cannot possibly provide you with all the answers, as the SvxLink software is far too deep to explain simply.
